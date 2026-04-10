@@ -250,9 +250,9 @@ function ReorderList({ medicines, onSendAlert, alertLoading }) {
       React.createElement('div', { className: 'flex gap-2' },
         React.createElement('button', { onClick: copyList, className: 'text-xs px-3 py-1.5 border border-gray-200 rounded-lg text-gray-600 hover:bg-white transition-colors' }, '📋 Copy'),
         React.createElement('button', {
-          onClick: () => onSendAlert(items), disabled: alertLoading,
-          className: 'text-xs px-3 py-1.5 bg-red-500 hover:bg-red-600 text-white rounded-lg font-semibold transition-colors disabled:opacity-60',
-        }, alertLoading ? 'Sending…' : '📧 Email Alert'),
+          onClick: () => sendWhatsappAlert(items),
+          className: 'text-xs px-3 py-1.5 bg-red-500 hover:bg-red-600 text-white rounded-lg font-semibold transition-colors',
+        },'Email Alert'),
       ),
     ),
     React.createElement('div', { className: 'divide-y divide-gray-100' },
